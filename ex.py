@@ -62,7 +62,7 @@ try:
     driver.find_element(By.ID, "login-submit").click()
 
     time.sleep(5)
-``
+
     print("✅ Logged in successfully!")
 
     time.sleep(15)
