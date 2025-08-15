@@ -22,7 +22,7 @@ class TESTSCRIPTEEXECUTION(Basepage):
         self.driver.maximize_window()
 
         # Load the workbook and select the "Result" worksheet or create it if it doesn't exist
-        workbook = openpyxl.load_workbook(r'C:\Users\PRaj7\PycharmProjects\DORUserStory\Config\scriptExecutionIssueKey_check.xlsx')
+        workbook = openpyxl.load_workbook(r'/Users/antew/Desktop/scriptExecutionIssueKey_check.xlsx')
         if 'Result' not in workbook.sheetnames:
             workbook.create_sheet(title='Result')
         worksheet = workbook['Result']
@@ -51,7 +51,7 @@ class TESTSCRIPTEEXECUTION(Basepage):
                 cell.fill = PatternFill(start_color="FFFF00", end_color="FFFF00", fill_type="solid")
 
         # Save the workbook
-        workbook.save(r'C:\Users\PRaj7\PycharmProjects\DORUserStory\Config\scriptExecutionIssueKey_check.xlsx')
+        workbook.save(r'/Users/antew/Desktop/scriptExecutionIssueKey_check.xlsx')
 
         # Return the test results
         return test_results

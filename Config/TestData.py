@@ -2,7 +2,7 @@ import openpyxl
 
 class TestData():
     def Links(self):
-        workbook = openpyxl.load_workbook("C:\\Users\\PRaj7\\PycharmProjects\\DORUserStory\\Config\\DOR_Check.xlsx")
+        workbook = openpyxl.load_workbook("/Users/antew/Desktop/DOR_Check.xlsx")
         sheet = workbook["URL"]
         total_rows = sheet.max_row
         total_colmns = sheet.max_column
@@ -22,7 +22,7 @@ print("User Story",obj.Links())
 
 class TestScriptData:
     def Links(self):
-        workbook = openpyxl.load_workbook("C:\\Users\\PRaj7\\PycharmProjects\\DORUserStory\\Config\\script_Check.xlsx")
+        workbook = openpyxl.load_workbook("/Users/antew/Desktop/script_Check.xlsx")
         sheet = workbook["URL"]
         total_rows = sheet.max_row
         total_colmns = sheet.max_column
@@ -38,7 +38,7 @@ print("Test Script",obj.Links())
 
 class TestDataBug:
     def Links(self):
-        workbook = openpyxl.load_workbook("C:\\Users\\PRaj7\\PycharmProjects\\DORUserStory\\Config\\Bug_Check.xlsx")
+        workbook = openpyxl.load_workbook("/Users/antew/Desktop/Bug_Check.xlsx")
         sheet = workbook["URL"]
         total_rows = sheet.max_row
         total_colmns = sheet.max_column
@@ -53,7 +53,7 @@ print("Bug Data",obj.Links())
 
 class TestExecutionData:
     def Links(self):
-        workbook = openpyxl.load_workbook("C:\\Users\\PRaj7\\PycharmProjects\\DORUserStory\\Config\\scriptExecutionIssueKey_check.xlsx")
+        workbook = openpyxl.load_workbook("/Users/antew/Desktop/scriptExecutionIssueKey_check.xlsx")
         sheet = workbook["URL"]
         total_rows = sheet.max_row
         total_colmns = sheet.max_column
@@ -70,7 +70,7 @@ print("Test Execution Data",obj.Links())
 
 class TestExecutionTestIssueKey:
     def Links(self):
-        workbook = openpyxl.load_workbook("C:\\Users\\PRaj7\\PycharmProjects\\DORUserStory\\Config\\scriptPostExecutionTestIssueKey_check.xlsx")
+        workbook = openpyxl.load_workbook("/Users/antew/Desktop/scriptPostExecutionTestIssueKey_check.xlsx")
         sheet = workbook["URL"]
         total_rows = sheet.max_row
         total_colmns = sheet.max_column

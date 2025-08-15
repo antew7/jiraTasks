@@ -11,7 +11,7 @@ driver.implicitly_wait(10)
 #testIssueKey="JCVZ-1030"
 executionKey="AFJX-11576"
 testIssueKey="AFJX-11010"
-driver.get("https://jira.jnj.com/secure/XrayExecuteTest!default.jspa?testExecIssueKey=AFJX-11576&testIssueKey=AFJX-11010")
+driver.get("hhttps://whitefoxacc7.atlassian.net/browse/GJ-2")
 driver.maximize_window()
 time.sleep(2)
 scrollTo=driver.find_element(By.XPATH,"//div[@class='execution-steps-module-heading mod-header']")
